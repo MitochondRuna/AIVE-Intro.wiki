@@ -2,6 +2,6 @@
 
 This is the introduction site of AIVE project, contains project's overview, onboarding checklist and many other materials for the project's beginners.
 
-1. Project Overview
+[1. Project Overview](https://github.com/MitochondRuna/AIVE-Intro/wiki/Project-Overview)
 
-2. Onboarding Checklist for WEHI's Future Interns
+[2. Onboarding Checklist for WEHI's Future Interns](https://github.com/MitochondRuna/AIVE-Intro/wiki/Onboarding-Checklist-for-New-Interns)
