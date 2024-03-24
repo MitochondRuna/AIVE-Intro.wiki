@@ -11,6 +11,12 @@ FIB-SEM is ideally suited for the acquisition of 3D ultrastructural images from 
 The project would involve a series of stages to bring the software infrastructure to a level that will help with development. The initial stage would involve the setup of the workflow along with testing and improving the documentation of the workflow on a local laptop. The potential second stage would be to aim to run the workflow in the WEHI HPC environment known as Milton.
 
 The potential third stage would be to add more data to test the workflow to ensure that the test coverage is broader than it is currently. Once this third stage is achieved, there will be an opportunity to work on streamlining the AIVE workflow.
+
+References:
+
+1. https://en.wikipedia.org/wiki/Electron_microscope
+2. https://www.sciencedirect.com/science/article/pii/S1097276521001696
+
 ## Duties while on placement
 In this role, you will need to be willing to read and synthesise the original paper with the latest documentation, and work with the Research Software Engineer (RSE) to help streamline all parts of the workflow.
 
