@@ -17,7 +17,17 @@ References:
 1. https://en.wikipedia.org/wiki/Electron_microscope
 2. https://www.sciencedirect.com/science/article/pii/S1097276521001696
 
-## Duties while on placement
+## AIVE Process Flow Diagram
+
+Focus: Appearance of the cell images after each stage's processing 
+![Focus: What task each stage actually do and their dependencies](https://github.com/MitochondRuna/AIVE-Intro/assets/141910056/5b60e935-bd9d-4474-9693-ac8850343367)
+
+
+Focus: What task each stage actually do and their dependencies
+![81a6e7f6-f8e1-48fd-868a-824a985e7639](https://github.com/MitochondRuna/AIVE-Intro/assets/141910056/fd947445-eba0-4797-83fb-461c6c58f5b7)
+
+
+## Student Intern's Duties while on placement
 In this role, you will need to be willing to read and synthesise the original paper with the latest documentation, and work with the Research Software Engineer (RSE) to help streamline all parts of the workflow.
 
 The Research Data Engineer Intern role will:
