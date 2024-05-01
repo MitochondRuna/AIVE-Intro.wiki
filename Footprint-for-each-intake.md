@@ -1,1 +1,1 @@
-1
+* [2024 S1 Contribution](https://github.com/MitochondRuna/AIVE-Intro/wiki/2024-S1-Intake)
