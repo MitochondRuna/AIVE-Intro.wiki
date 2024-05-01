@@ -8,4 +8,4 @@ This is the introduction site of AIVE project, contains project's overview, onbo
 
 [3. If You Are Keen To Help](https://github.com/MitochondRuna/AIVE-Intro/wiki/Pull-Request-&-Branches)
 
-[4. WEKA Merge Script](https://github.com/MitochondRuna/AIVE-Intro/wiki/WEKA-Merge-Script)
+[4. Footprints of each intake](https://github.com/MitochondRuna/AIVE-Intro/wiki/Footprint-for-each-intake)
