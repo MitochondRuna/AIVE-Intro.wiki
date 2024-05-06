@@ -9,5 +9,5 @@
     Without GUI (Recommended for other OS): [Here](https://github.com/MitochondRuna/AIVE-Intro/tree/main/ARFF%20Merge%20(without%20GUI))
 
 * Attribute selection
-    With GUI(Attribute selection):https://github.com/MitochondRuna/AIVE-Intro/tree/WEHI-Internship-S1-2024/AttributeSelection%20(with%20GUI)
+    With GUI(Attribute selection):[Here](https://github.com/MitochondRuna/AIVE-Intro/tree/WEHI-Internship-S1-2024/AttributeSelection%20(with%20GUI)
 
