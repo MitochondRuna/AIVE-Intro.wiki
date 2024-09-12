@@ -1,3 +1,5 @@
 - Added details of organelle segmentation (Blur masks marco)
 
 - Transcribed Marco1 (Split masks marco) & Marco1b (Blur masks marco) into python version
+
+- Our tech notes: [Here](https://wehieduau.sharepoint.com/:f:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/AIVE/2024%20Semester2/Technical%20Notes?csf=1&web=1&e=w9oIjA)
