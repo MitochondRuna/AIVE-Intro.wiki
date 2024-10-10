@@ -1,4 +1,4 @@
-## Blur Masks Marco
+## Blur Masks Macro
 
 ### Why Blur the Masks?
 
